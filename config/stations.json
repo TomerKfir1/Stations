@@ -1,0 +1,18 @@
+{
+  "branches": [
+    {
+      "name": "midland_chambers_shy4",
+      "station": "Midland",
+      "environment": "production",
+      "host": "midland-chambers-shy4.station.local",
+      "port": 5025,
+      "timeout": 10.0,
+      "description": "Midland site, Chambers anechoic chamber, SHY branch 4",
+      "aliases": [
+        "Midland Chambers SHY-4",
+        "Midland Chambers shy four",
+        "mc_shy4"
+      ]
+    }
+  ]
+}
